@@ -1,0 +1,28 @@
+{
+  "name": "itsec-bank-app",
+  "version": "1.0.0",
+  "repository": "https://github.com/dbwebb-se/itsec-proj",
+  "description": "Bank application for project in itsec course.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "linter": "eslint .",
+    "linter-fix": "eslint . --fix",
+    "clean": "rm -rf build/",
+    "clean-all": "npm run clean && rm -rf node_modules/ && rm -f package-lock.json"
+  },
+  "author": "Marie Grahn",
+  "license": "ISC",
+  "dependencies": {
+    "@eslint/eslintrc": "^3.2.0",
+    "@eslint/js": "^9.15.0",
+    "ejs": "^3.1.9",
+    "eslint": "^9.1",
+    "express": "^4.21.1",
+    "express-session": "^1.18.1",
+    "globals": "^15.12.0",
+    "sqlite3": "^5.1.7"
+  }
+}

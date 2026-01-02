@@ -1,0 +1,11 @@
+version: "3"
+
+services:
+    app:
+        image: "itsecdbwebb/itsec-bank:latest"
+        container_name: "bank-app"
+        ports:
+            - "1337:1337"
+        volumes:
+            - "./:/app/"
+            - "/app/node_modules"

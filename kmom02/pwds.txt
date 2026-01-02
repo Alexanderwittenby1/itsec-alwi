@@ -1,0 +1,3 @@
+# Passwords for the file password1.txt == jdoe
+# Passwords for the file password6.txt == (marie, martin)
+

@@ -1,0 +1,9 @@
+<form class="manage-part" action="/manage/account/create">
+    <table class="manage-users">
+    <h1>Create account</h1>
+    <tr>
+        <td><input type="text" name="new_account_name" id="new_account_name" placeholder="Account name"><input type="submit" value="Create account" name="create"></td>
+        <input type="hidden" value="<%= session.viewUser[0].id %>" name="new_account_user_id">
+    </tr>
+    </table>
+</form>
